@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>3826108</id>
+      <size>97</size>
+      <mode>interpolation</mode>
+      <overlap>5</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-04-05 13:56:31.028290+00:00</created>
+      <updated>2026-04-05 15:00:31.580151+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>96</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>3825048</id>
+          <start>0</start>
+          <stop>96</stop>
+          <url>https://app.cvat.ai/api/jobs/3826108/dataset/export/api/jobs/3826108</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>11_-1</username>
+        <email>olivaphamdang@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>hand</name>
+          <color>#f08cb3</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-04-05 15:00:38.681249+00:00</dumped>
+    <original_size>
+      <width>1280</width>
+      <height>720</height>
+    </original_size>
+  </meta>
+  <track id="0" label="hand" source="manual">
+    <points frame="17" keyframe="1" outside="0" occluded="0" points="513.49,693.84" z_order="0">
+    </points>
+    <points frame="18" keyframe="1" outside="0" occluded="0" points="523.00,689.10" z_order="0">
+    </points>
+    <points frame="19" keyframe="1" outside="0" occluded="0" points="532.50,682.00" z_order="0">
+    </points>
+    <points frame="20" keyframe="1" outside="1" occluded="0" points="532.50,682.00" z_order="0">
+    </points>
+  </track>
+</annotations>
